@@ -80,7 +80,8 @@ function emit() {
   bad = 0;
 }
 
-for (let i = 0; i < buf.length; i++) {
+const total = buf.length;
+for (let i = 0; i < total; i++) {
   const b = buf[i];
   if (b > 32) {
     count++;
